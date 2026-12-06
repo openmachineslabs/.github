@@ -8,8 +8,6 @@ AI Model Series: https://huggingface.co/OpenMachinesLabs
 
 <h2>AI Softwares</h2>
 
-`•Architect Editor:` A `specialized editor` `for artificial intelligence training` and `fine-tuning`. (`Coming Soon`)
-
 `•LongLlama:` Interface software for `local models`, `styled after the ChatGPT interface`. (`Coming Soon`)
 
 <h4>As we always say... We want good AI.</h4>
